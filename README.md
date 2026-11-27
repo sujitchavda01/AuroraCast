@@ -4,7 +4,7 @@
 > 
 > Combines real-time NOAA SWPC solar wind and planetary K-index satellite telemetry, NOAA Ovation Prime auroral oval modeling, Open-Meteo atmospheric cloud dynamics, and VIIRS artificial night sky brightness data with an **XGBoost gradient-boosting machine learning engine** and an **interactive SpaceX-inspired 3D Earth & 1st-Person Ground Sky Cam dashboard**.
 
----
+--- 
 
 ## 📑 Table of Contents
 
@@ -677,5 +677,6 @@ AVF/
 - **Atmospheric Weather Telemetry:** Provided by the **Open-Meteo Weather API** (under Creative Commons Attribution 4.0 International license), synthesizing models from ECMWF, NOAA GFS, and DWD.
 - **Light Pollution Data:** Derived from the **VIIRS Day/Night Band** (Suomi NPP satellite) and the *World Atlas of Artificial Night Sky Brightness* (Falchi et al., Science Advances, 2016).
 - **License:** Open-source under the MIT License.
-#   A u r o r a C a s t  
+#   A u r o r a C a s t 
+ 
  
