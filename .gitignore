@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local browser profile data
+chrome_debug_profile/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log

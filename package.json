@@ -1,0 +1,14 @@
+{
+  "name": "avf",
+  "version": "1.0.0",
+  "description": "AVF - Aurora Visible Forecast: Space Weather Visibility Probability Forecaster",
+  "type": "module",
+  "scripts": {
+    "start": "node run.js",
+    "dev": "node run.js",
+    "backend": "python backend/main.py",
+    "frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend"
+  }
+}
